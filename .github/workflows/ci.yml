@@ -1,11 +1,10 @@
-# print-engine-android: host build, host tests, licence guard and the NDK build.
+# print-engine: host build, host tests, licence guard and the NDK build.
 # Copyright (C) 2026 Petar Popov
 # GPL-2.0-or-later; see README.md and COPYING.
 name: CI
 
 on:
   push:
-  pull_request:
 
 jobs:
   host:

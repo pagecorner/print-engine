@@ -1,4 +1,4 @@
-# print-engine-android: tests of the Android program check.
+# print-engine: tests of the Android program check.
 # Copyright (C) 2026 Petar Popov
 # GPL-2.0-or-later; see README.md and COPYING.
 #

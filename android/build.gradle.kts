@@ -1,4 +1,4 @@
-// print-engine-android: Android library module that packs the program, Gutenprint's data and the
+// print-engine: Android library module that packs the program, Gutenprint's data and the
 // printer table.
 // Copyright (C) 2026 Petar Popov
 // GPL-2.0-or-later; see README.md and COPYING.

@@ -1,4 +1,4 @@
-/* print-engine-android
+/* print-engine
    Copyright (C) 2026 Petar Popov
 
    print-engine: a printer driver program over Gutenprint. `describe`

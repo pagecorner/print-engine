@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- print-engine-android: the Android library module's manifest. The module
+<!-- print-engine: the Android library module's manifest. The module
      holds no code: the program (a native library file), the data (assets) and
      resources only.
      Copyright (C) 2026 Petar Popov

@@ -1,4 +1,4 @@
-/* print-engine-android
+/* print-engine
    Copyright (C) 2026 Petar Popov
 
    A reader of PWG Raster streams (PWG 5102.4): the sync word, then per

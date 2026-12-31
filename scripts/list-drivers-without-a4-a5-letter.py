@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# print-engine-android: writes the list of the drivers whose papers include
+# print-engine: writes the list of the drivers whose papers include
 # none of A4, A5 and Letter, which the printer table leaves out.
 # Copyright (C) 2026 Petar Popov
 # GPL-2.0-or-later; see README.md and COPYING.
@@ -23,7 +23,7 @@ from concurrent.futures import ThreadPoolExecutor
 
 PAPERS = ("iso_a4_210x297mm", "iso_a5_148x210mm", "na_letter_8.5x11in")
 HEADER = """\
-# print-engine-android: the drivers whose papers include none of A4, A5 and
+# print-engine: the drivers whose papers include none of A4, A5 and
 # Letter (iso_a4_210x297mm, iso_a5_148x210mm, na_letter_8.5x11in), one per
 # line. scripts/generate-resources.py leaves them out of the printer table.
 # Generated; do not edit. Remake it after a change to Gutenprint or its data:

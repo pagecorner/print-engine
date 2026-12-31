@@ -1,4 +1,4 @@
-# print-engine-android: tests of the licence guard.
+# print-engine: tests of the licence guard.
 # Copyright (C) 2026 Petar Popov
 # GPL-2.0-or-later; see README.md and COPYING.
 import os

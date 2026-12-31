@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# print-engine-android: fails when a source file of this repository lacks
+# print-engine: fails when a source file of this repository lacks
 # its licence notice.
 # Copyright (C) 2026 Petar Popov
 # GPL-2.0-or-later; see README.md and COPYING.

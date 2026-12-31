@@ -1,4 +1,4 @@
-# print-engine-android: the print-engine program over Gutenprint.
+# print-engine: the print-engine program over Gutenprint.
 # Copyright (C) 2026 Petar Popov
 # GPL-2.0-or-later; see README.md and COPYING.
 #

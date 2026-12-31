@@ -1,4 +1,4 @@
-# print-engine-android: libgutenprint 5.3.5 as a static library.
+# print-engine: libgutenprint 5.3.5 as a static library.
 # Copyright (C) 2026 Petar Popov
 # GPL-2.0-or-later; see README.md and COPYING.
 #

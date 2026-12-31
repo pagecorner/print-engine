@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# print-engine-android: runs the Android build of the program on an emulator
+# print-engine: runs the Android build of the program on an emulator
 # and compares its job with the host build's golden job.
 # Copyright (C) 2026 Petar Popov
 # GPL-2.0-or-later; see README.md and COPYING.

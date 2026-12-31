@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# print-engine-android: builds the program with the Android NDK and checks it.
+# print-engine: builds the program with the Android NDK and checks it.
 # Copyright (C) 2026 Petar Popov
 # GPL-2.0-or-later; see README.md and COPYING.
 #

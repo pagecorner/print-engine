@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# print-engine-android: writes the Android resources that describe a data
+# print-engine: writes the Android resources that describe a data
 # directory: the printer table, IEEE 1284 make and model to Gutenprint
 # driver, and the version of the data.
 # Copyright (C) 2026 Petar Popov

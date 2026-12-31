@@ -1,4 +1,4 @@
-/* print-engine-android
+/* print-engine
    Copyright (C) 2026 Petar Popov
 
    config.h for Gutenprint 5.3.5, written by hand for glibc and bionic.

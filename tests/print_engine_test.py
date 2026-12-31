@@ -1,4 +1,4 @@
-# print-engine-android: host tests of the print-engine program.
+# print-engine: host tests of the print-engine program.
 # Copyright (C) 2026 Petar Popov
 # GPL-2.0-or-later; see README.md and COPYING.
 #

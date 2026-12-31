@@ -1,4 +1,4 @@
-# print-engine-android: a PWG Raster writer for the host tests.
+# print-engine: a PWG Raster writer for the host tests.
 # Copyright (C) 2026 Petar Popov
 # GPL-2.0-or-later; see README.md and COPYING.
 #

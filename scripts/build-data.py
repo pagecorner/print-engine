@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# print-engine-android: builds Gutenprint's data directory.
+# print-engine: builds Gutenprint's data directory.
 # Copyright (C) 2026 Petar Popov
 # GPL-2.0-or-later; see README.md and COPYING.
 #

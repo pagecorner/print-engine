@@ -1,4 +1,4 @@
-# print-engine-android
+# print-engine
 
 A command-line printing tool over [Gutenprint](https://gimp-print.sourceforge.io/): PWG Raster pages in, a printer's own bytes out. It builds and is tested on Linux, and builds for Android with the NDK, where an app runs it as a separate process for one print job. An Android library module packs the Android build, Gutenprint's data and a table of the printers the data drives.
 
@@ -169,7 +169,7 @@ The first commit after the repository's start imports the release tarball unchan
 ## Updating upstream
 
 1. `scripts/import-upstream.sh gutenprint <unpacked release>` replaces `third_party/gutenprint` and stages it. A plain `git add` drops the files that upstream's own `.gitignore` files match; the script adds them all and fails if any is missing.
-2. Commit the import alone, in its own pull request.
+2. Commit the import alone.
 3. Reapply the changes above, if any, each in its own commit. Bring `cmake/Gutenprint.cmake` and `src/gutenprint-config/config.h` up to the new `Makefile.am` and `configure.ac`, make a new golden file, remake `scripts/drivers-without-a4-a5-letter.txt` (see "The Android library module"), and run `mise run ci`.
 
 ## Releases
@@ -178,4 +178,8 @@ Each release of an app on Google Play that ships this module tags the commit of 
 
 ## Working on it
 
-Changes reach `main` by pull request, squash-merged. Every new source file starts with the notice in `src/print-engine.c`, and build and test files carry the one-line notice used in `CMakeLists.txt`. This repository is public: its commits, comments and docs name no product or company that uses it.
+A change is made in the checkout of the app that uses this repository as a submodule, as one commit on top of `main` here (an upstream import is a commit of its own). Landing the app's branch runs `mise run ci` here and pushes the commit to `main` here, then lands the app. CI on GitHub runs after that, on a clean machine.
+
+`main` is the only branch, there are no merge commits, and pull requests are switched off. A commit's author and committer use the project's public mailbox, `petar.popov.apps@gmail.com`, and commits are not signed. A release tag is a plain, unsigned one (`git tag --no-sign <name> <commit>`), which carries no name or address.
+
+Every new source file starts with the notice in `src/print-engine.c`, and build and test files carry the one-line notice used in `CMakeLists.txt`. This repository is public: its commits, comments and docs name no product or company that uses it.

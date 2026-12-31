@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# print-engine-android: checks a program that the NDK built for Android.
+# print-engine: checks a program that the NDK built for Android.
 # Copyright (C) 2026 Petar Popov
 # GPL-2.0-or-later; see README.md and COPYING.
 #

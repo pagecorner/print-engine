@@ -1,4 +1,4 @@
-/* print-engine-android
+/* print-engine
    Copyright (C) 2026 Petar Popov
 
    PWG media names (PWG 5101.1) for Gutenprint's papers.

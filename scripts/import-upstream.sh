@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# print-engine-android: replaces a vendored tree with an upstream release.
+# print-engine: replaces a vendored tree with an upstream release.
 # Copyright (C) 2026 Petar Popov
 # GPL-2.0-or-later; see README.md and COPYING.
 #

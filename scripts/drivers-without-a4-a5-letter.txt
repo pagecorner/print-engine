@@ -1,4 +1,4 @@
-# print-engine-android: the drivers whose papers include none of A4, A5 and
+# print-engine: the drivers whose papers include none of A4, A5 and
 # Letter (iso_a4_210x297mm, iso_a5_148x210mm, na_letter_8.5x11in), one per
 # line. scripts/generate-resources.py leaves them out of the printer table.
 # Generated; do not edit. Remake it after a change to Gutenprint or its data:
